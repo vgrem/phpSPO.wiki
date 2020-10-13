@@ -44,7 +44,7 @@ To grant permissions to the app, copy the XML below to the App’s permission re
 
 
 
-Example
+### Example
 
 ```php
 require_once __DIR__ . '/../vendor/autoload.php';
