@@ -32,7 +32,7 @@ To grant permissions to the app, copy the XML below to the App’s permission re
 > </AppPermissionRequests>
 > ```
 > 
-> If you see the error message `Sorry, only tenant administrators can add or give access to this app" and the Trust It button is disabled, you are not on the correct page for the tenant administration site. Check the appinv.aspx page URL and make sure it includes` -admin.
+> If you see the error message `Sorry, only tenant administrators can add or give access to this app"` and the Trust It button is disabled, you are not on the correct page for the tenant administration site. Check the `appinv.aspx` page URL and make sure it includes `-admin`.
 > 
 
 
